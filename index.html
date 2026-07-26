@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robbin | Database Engineer & Data Architect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-shapes-container">
+        <div class="shape shape-triangle red" style="top: 10%; left: 15%;"></div>
+        <div class="shape shape-circle blue" style="top: 25%; left: 80%;"></div>
+        <div class="shape shape-square yellow" style="top: 45%; left: 8%;"></div>
+        <div class="shape shape-wave green" style="top: 60%; left: 85%;"></div>
+        <div class="shape shape-circle red" style="top: 75%; left: 12%;"></div>
+        <div class="shape shape-triangle yellow" style="top: 88%; left: 82%;"></div>
+    </div>
+
+    <header class="mobile-header">
+        <a href="#hero" class="logo">Robbin</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-area">
+            <a href="#hero" class="logo">Robbin</a>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#about" class="nav-link"><i class="fa-solid fa-user"></i> About</a></li>
+                <li><a href="#competencies" class="nav-link"><i class="fa-solid fa-layer-group"></i> Expertise</a></li>
+                <li><a href="#projects" class="nav-link"><i class="fa-solid fa-briefcase"></i> Projects</a></li>
+                <li><a href="#insights" class="nav-link"><i class="fa-solid fa-book-open"></i> Insights</a></li>
+                <li><a href="#experience" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Experience</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+        <footer class="sidebar-footer">
+            <p>&copy; 2026 Robbin. Database Portfolio.</p>
+        </footer>
+    </aside>
+
+    <main class="main-content">
+
+        <section id="hero" class="hero-section">
+            <div class="grid-overlay"></div>
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <img src="images/Robbin.avif" alt="Robbin Joe" class="hero-avatar">
+                </div>
+                <h1>DATABASE ENGINEER<br>& DATA ARCHITECT</h1>
+                <p class="hero-subtitle">Building robust, scalable, and optimized data infrastructures.<br>Crafting high-performance solutions for complex data challenges.</p>
+                
+                <div class="social-links">
+                    <a href="#" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" target="_blank" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+                <div class="scroll-down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Robbin</h2>
+                <div class="about-grid">
+                    <div class="about-avatar-wrapper">
+                        <img src="images/Robbin.avif" alt="Robbin Profile" class="about-avatar">
+                        <span class="avatar-badge">About Me</span>
+                    </div>
+                    <div class="about-info">
+                        <p class="about-desc">
+                            Robbin is a professional, performance-driven database engineer specializing in highly optimized database designs. Over the past several years, he has designed modern schemas and configured clusters that keep data secure, scalable, and readily accessible.
+                        </p>
+                        
+                        <div class="skills-tags">
+                            <h4>Key Skills</h4>
+                            <div class="tags-container">
+                                <span class="tag">SQL</span>
+                                <span class="tag">NoSQL</span>
+                                <span class="tag">Data Modeling</span>
+                                <span class="tag">Performance Tuning</span>
+                                <span class="tag">ETL Pipelines</span>
+                                <span class="tag">Cloud Databases (AWS, Azure, GCP)</span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-primary"><i class="fa-solid fa-download"></i> Download Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="competencies" class="section competencies-section">
+            <div class="container">
+                <h2 class="section-title">Core Competencies</h2>
+                <div class="grid grid-3">
+                    <div class="competency-card card-red">
+                        <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Database Optimization</h3>
+                        <p>Building high-performance index strategies, streamlining complex queries, and tailoring cache mechanisms.</p>
+                    </div>
+                    <div class="competency-card card-yellow">
+                        <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <h3>Data Warehousing</h3>
+                        <p>Designing modern enterprise-grade star and snowflake schemas ready for heavy analytics.</p>
+                    </div>
+                    <div class="competency-card card-orange">
+                        <div class="fa-solid card-icon fa-chart-line"></div>
+                        <h3>Performance Tuning</h3>
+                        <p>Identifying slow execution plans, profiling disk IO usage, and maximizing server throughput configurations.</p>
+                    </div>
+                    <div class="competency-card card-teal">
+                        <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+                        <h3>Cloud Database Architecture</h3>
+                        <p>Deploying resilient clusters across AWS, GCP, and Azure with seamless automated horizontal scaling.</p>
+                    </div>
+                    <div class="competency-card card-blue">
+                        <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>High Availability & DR</h3>
+                        <p>Configuring real-time active-active replication systems, master-slave layouts, and failover pathways.</p>
+                    </div>
+                    <div class="competency-card card-pink">
+                        <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Enterprise Storage</h3>
+                        <p>Fine-tuning storage engines, configuring RAID systems, and managing petabyte-scale distributed data.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="grid grid-2">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-tag">Case Study</span>
+                            <h3>E-commerce Data Re-architecture</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>Redesigned a relational transactional schema to handle over 10M peak active daily requests without data degradation.</p>
+                            <div class="tech-stack">
+                                <span>PostgreSQL</span>
+                                <span>Python</span>
+                                <span>AWS Aurora</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-tag">Live Infrastructure</span>
+                            <h3>Real-time Analytics Pipeline</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>Engineered an automated streaming ingestion pipeline using CDC logs to pump data into warehouse pools in milliseconds.</p>
+                            <div class="tech-stack">
+                                <span>PostgreSQL</span>
+                                <span>Python</span>
+                                <span>AWS RDS</span>
+                                <span>Kafka</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-tag">Enterprise Architecture</span>
+                            <h3>Scalable Multi-region PostgreSQL Cluster</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>Configured global multi-write capabilities using logical replication networks across 3 distinct geographic cloud nodes.</p>
+                            <div class="tech-stack">
+                                <span>PostgreSQL</span>
+                                <span>Python</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <span class="project-tag">Case Study</span>
+                            <h3>NoSQL Scalability Migration</h3>
+                        </div>
+                        <div class="project-body">
+                            <p>Spearheaded zero-downtime structural database migrations from single instance systems to structured clusters.</p>
+                            <div class="tech-stack">
+                                <span>MongoDB</span>
+                                <span>Python</span>
+                                <span>AWS EC2</span>
+                                <span>Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="insights" class="section insights-section">
+            <div class="container">
+                <h2 class="section-title">Technical Insights</h2>
+                <div class="grid grid-2">
+                    <article class="insight-card">
+                        <div class="insight-header">
+                            <i class="fa-solid fa-server insight-icon"></i>
+                            <span class="insight-badge">Guides</span>
+                        </div>
+                        <h3>Optimizing Query Performance in Distributed Systems</h3>
+                        <p>A deep dive on query execution plans, partitioning strategies, and preventing common index bloat patterns.</p>
+                        <div class="insight-meta">
+                            <span><i class="fa-solid fa-user"></i> Author: Robbin</span>
+                        </div>
+                    </article>
+                    <article class="insight-card">
+                        <div class="insight-header">
+                            <i class="fa-solid fa-book insight-icon"></i>
+                            <span class="insight-badge">White Paper</span>
+                        </div>
+                        <h3>Database Sharding & Replication Strategies</h3>
+                        <p>Examining logical limits, consistent hashing schemas, and keeping ACID compliant states in highly partitioned clusters.</p>
+                        <div class="insight-meta">
+                            <span><i class="fa-solid fa-user"></i> Author: Robbin</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title">Experience & Recognition</h2>
+                <div class="timeline-grid">
+                    <div class="timeline-container">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2023 - Present</span>
+                            <h3>Senior Database Architect</h3>
+                            <p class="timeline-org">Enterprise Scale Systems</p>
+                            <p class="timeline-desc">Overseeing complete query structures, schema definitions, and setting storage optimization patterns for multi-million records database pools.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2021 - 2023</span>
+                            <h3>Database Administrator</h3>
+                            <p class="timeline-org">Global Software Hub</p>
+                            <p class="timeline-desc">Implemented multi-region disaster recovery protocols, daily performance optimizations, automated replication, and security hardening.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2018 - 2021</span>
+                            <h3>Junior Systems Engineer</h3>
+                            <p class="timeline-org">Apex Tech Solutions</p>
+                            <p class="timeline-desc">Collaborated on designing logical schema patterns, optimizing legacy slow storage pipelines, and monitoring system availability metrics.</p>
+                        </div>
+                    </div>
+                    <div class="certs-sidebar">
+                        <div class="certs-card">
+                            <h3>Professional Certifications</h3>
+                            <ul class="certs-list">
+                                <li><i class="fa-solid fa-certificate"></i> AWS Certified Database Specialist</li>
+                                <li><i class="fa-solid fa-certificate"></i> PostgreSQL Certified Administrator</li>
+                                <li><i class="fa-solid fa-certificate"></i> Professional Data Engineer (GCP)</li>
+                            </ul>
+                            <div class="resume-download-box">
+                                <p>Need an offline copy of my engineering profile?</p>
+                                <a href="#" class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download Resume</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Let's Collaborate</h2>
+                <div class="contact-layout">
+                    <div class="contact-intro">
+                        <h3>Your Professional Profile</h3>
+                        <p>Let's map out scalable data layers, structure performant databases, and secure your structural architecture pipelines.</p>
+                        <div class="contact-links">
+                            <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                            <a href="#" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                    <div class="contact-form-card">
+                        <form id="contactForm" onsubmit="event.preventDefault();">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="name" name="name" required placeholder="Name">
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" required placeholder="Email">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" required placeholder="Subject">
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder="Message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-submit">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
